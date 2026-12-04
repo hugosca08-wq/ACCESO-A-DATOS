@@ -28,6 +28,7 @@ public class JDBC_Sentencia_Preparada4 {
                     sInsert.setNull(4, Types.INTEGER);
                 }
                 sInsert.executeUpdate();
+                
             }
 
 
